@@ -34,6 +34,11 @@ class ClaimType(str, Enum):
     LATENESS = "lateness"               # bus was N minutes late
     AMOUNT_DISPUTE = "amount_dispute"   # refund amount / wrong charge on a trip
     DUPLICATE_CHARGE = "duplicate_charge"  # charged twice for one booking
+    PASS_SUBSCRIPTION = "pass_subscription"  # monthly-pass / subscription: auto-renewal,
+                                             # expiry, pass-not-working-at-scan. Ground
+                                             # truth is the pass ledger, NOT trips.csv —
+                                             # engine has no routing arm yet, so this
+                                             # fails closed to human_review (interim).
     ROUTE_DEVIATION = "route_deviation"    # driver took a different route
     SERVICE_QUALITY = "service_quality"    # AC off, breakdown, crowding, comfort
     INFO = "info"                       # "where is my bus", status question

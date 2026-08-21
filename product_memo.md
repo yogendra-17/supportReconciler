@@ -1,10 +1,9 @@
-
+//draft- Not for the reviewer
 1. **Who is your one user?**  - The product i'm thinking is primarily focused on the support agent,they can make fast decision,deterministic in nature,audit logs so they can defend there decision.
 While support lead later view on analytics and improve the metrics,same goes for the ops lead(not sure exact task of ops lead here)
 2. **What exact problem are you solving for them?** Support agent are manually reconciling the refund and missed pickup claims agains operational records,while high weighted tickets like harresment might be waiting which require immediate human attention
 This failure from the support agents not only produces the cost surcharges but also the market/brand value of the company
 3. **Why this, and not the obvious alternatives?** I'm not thinking to build a AI that approve refund and solve tickets rather a AI assisted evidence backed support decision.
-Rejected full auto resolution because 
 4. **What does success look like in six months?** time to reach human agent will reduce,refund leakage and audit records will work
 Need to think on the edge cases that fail the determinstic engine/People,
 trying to reach the human via putting security problem lead to escalation of p1 tickets

@@ -1,0 +1,5 @@
+# Runtime deps for the extraction layer (stage [1]). The deterministic core
+# (reconciler/) and the hermetic test suite need NONE of these — they are stdlib-only.
+# These are required only for the live LLM path (--extractor llm).
+openai>=1.30
+python-dotenv>=1.0
